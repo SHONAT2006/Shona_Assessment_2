@@ -5,7 +5,7 @@ function LandingPage() {
   const navigate = useNavigate();
   return (
     <div className="page">
-      <h1>Micro Blog</h1>
+      <h1>Post Blogging</h1>
       <button onClick={() => navigate("/create")}>Create Post</button>
       <button onClick={() => navigate("/view")}>View Posts</button>
     </div>
@@ -39,7 +39,7 @@ function CreatePost({ posts, setPosts }) {
 
   return (
     <div className="page">
-      <h2>Create Post</h2>
+      <h2>Post Something</h2>
       <input
         type="text"
         value={caption}
@@ -66,7 +66,7 @@ function ViewPosts({ posts }) {
         <div key={index} className="post">
           {p.image && <img src={p.image} alt="post" className="post-img" />}
           <p>{p.caption}</p>
-          <button onClick={() => navigate(`/post/${index}`)}>View Details</button>
+          <button onClick={() => navigate(`/post/${index}`)}>Details</button>
         </div>
       ))}
       <button onClick={() => navigate("/")}>Back</button>
